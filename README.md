@@ -1,2 +1,2 @@
 Your typical Github profiles are boring, so here's a song recommendation.
-<figure><img width="300" height="300" src="https://i.scdn.co/image/ab67616d0000b273d9d27779fe8d795a7aefae7f" alt="レイヴン・フリージア" /><figcaption align="center"><a href="https://open.spotify.com/track/0JDisHaHRLsgyQV8f0tglN" target="_blank">レイヴン・フリージア</a> by 幸祜</figcaption></figure>
+<figure><img width="300" height="300" src="https://i.scdn.co/image/ab67616d0000b27338206e0674b74691dd7ce0ae" alt="青色少女" /><figcaption align="center"><a href="https://open.spotify.com/track/1RBRZChKHfkrgMkO4l72Ll" target="_blank">青色少女</a> by THE BINARY</figcaption></figure>
